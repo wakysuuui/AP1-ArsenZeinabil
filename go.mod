@@ -1,3 +1,3 @@
-module github.com/arsenzeinabil/assignment1
+module github.com/wakysuuui/AP1-ArsenZeinabil
 
 go 1.22
